@@ -5,3 +5,9 @@ services:
       POSTGRES_PASSWORD: postgres
     ports:
       - '5432:5432'
+
+  localstack:
+    image: localstack/localstack
+    ports:
+      - '4566:4566'
+      - '4510-4559:4510-4559'
